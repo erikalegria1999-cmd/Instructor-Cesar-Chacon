@@ -19,19 +19,19 @@ cors = CORS(api, resources={
     })
     """
     
-CORS(
-    api,
-    resources={
-        r"/api/*": {
-            "origins": [
-                "http://localhost:5173",
-                "http://localhost:3000",
-            ],
-            "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-            "allow_headers": ["Content-Type", "Authorization"],
-        }
-    },
-)
+# CORS(
+#     api,
+#     resources={
+#         r"/api/*": {
+#             "origins": [
+#                 "http://localhost:5173",
+#                 "http://localhost:3000",
+#             ],
+#             "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+#             "allow_headers": ["Content-Type", "Authorization"],
+#         }
+#     },
+# )
 
 CORS(api)
 
